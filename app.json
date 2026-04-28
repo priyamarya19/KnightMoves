@@ -18,8 +18,9 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#1a1a2e"
       },
+      "package": "com.knightmoves.chess",
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
